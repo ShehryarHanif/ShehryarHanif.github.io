@@ -99,6 +99,7 @@ dl div {
 }
 
 .top li:last-child {
+  margin-left: 6px;
   margin-right: -10px;
 }
 
@@ -232,7 +233,7 @@ h1 {
 @media (min-width: 761px) {
   .hero {
     display: grid;
-    grid-template-columns: 1fr 127px;
+    grid-template-columns: 1fr 133px;
     gap: 48px;
     align-items: start;
   }
