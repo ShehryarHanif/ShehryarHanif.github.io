@@ -56,15 +56,20 @@ a {
   flex-wrap: wrap;
 }
 
+.steps {
+  display: grid;
+  grid-template-columns: 1fr max-content;
+  column-gap: 20px;
+}
+
 .steps li {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 1 / -1;
   align-items: baseline;
 }
 
 .steps .date {
-  flex: none;
   font-size: 16px;
 }
 
