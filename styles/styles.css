@@ -292,9 +292,8 @@ h2 {
 }
 
 .list > .lead::before {
-  background: #f0a35e;
-  border-color: #f0a35e;
-  box-shadow: 0 0 0 6px light-dark(#fde9d3, #4a3420);
+  background: var(--link);
+  box-shadow: 0 0 0 6px light-dark(#d3eaed, #1b414b);
   top: 18px;
 }
 
@@ -367,7 +366,7 @@ dd {
   font-weight: 800;
   letter-spacing: -.05em;
   line-height: 1.05;
-  color: light-dark(#c4661c, #f0a35e);
+  color: var(--link);
 }
 
 dt {
