@@ -60,10 +60,12 @@ a {
   display: flex;
   justify-content: space-between;
   gap: 20px;
+  align-items: baseline;
 }
 
 .steps .date {
   flex: none;
+  font-size: 16px;
 }
 
 dl div {
@@ -238,7 +240,7 @@ h1 {
 }
 
 main.wrap {
-  width: min(910px, 100% - 40px);
+  width: min(940px, 100% - 40px);
 }
 
 section {
@@ -262,11 +264,11 @@ h2 {
   font-weight: 800;
   letter-spacing: -.04em;
   line-height: 1.05;
-  margin: 0 0 28px 160px;
+  margin: 0 0 28px 190px;
 }
 
 .list {
-  margin-left: 160px;
+  margin-left: 190px;
   border-left: 3px solid var(--line);
 }
 
@@ -301,6 +303,8 @@ h2 {
   position: absolute;
   right: calc(100% + 26px);
   top: 0;
+  font-size: 16px;
+  line-height: 31px;
   font-weight: 600;
   color: var(--soft);
 }
@@ -341,7 +345,7 @@ strong {
 
 .steps {
   margin-top: 14px;
-  max-width: 460px;
+  max-width: 510px;
   color: var(--soft);
 }
 
@@ -592,7 +596,16 @@ footer {
   .list > li > .date {
     position: static;
     display: block;
-    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .steps li {
+    display: block;
+    padding-block: 5px;
+  }
+
+  .steps .date {
+    display: block;
   }
 
   .list > .lead::before {
