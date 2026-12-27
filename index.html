@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&amp;display=swap">
-  <link rel="stylesheet" href="styles/styles.css?v=3">
+  <link rel="stylesheet" href="styles/styles.css?v=5">
 </head>
 <body>
 <svg width="0" height="0" class="sprite" aria-hidden="true">
@@ -25,7 +25,7 @@
   <symbol id="i-email" viewBox="0 0 24 24"><path d="M2.5 4h19A2.5 2.5 0 0 1 24 6.5v.6l-12 7-12-7v-.6A2.5 2.5 0 0 1 2.5 4zM0 9.4v8.1A2.5 2.5 0 0 0 2.5 20h19a2.5 2.5 0 0 0 2.5-2.5V9.4l-12 7z"/></symbol>
 </svg>
 <header>
-  <nav class="wrap" aria-label="Main">
+  <nav class="wrap top" aria-label="Main">
     <ul>
       <li><a href="attachments/Shehryar%20Hanif%20-%20Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
       <li><a class="logo" href="https://github.com/ShehryarHanif" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
@@ -34,15 +34,31 @@
     </ul>
   </nav>
   <div class="wrap hero">
-    <h1>Shehryar Hanif</h1>
-    <p>I'm a Senior Software Engineer at noon in Dubai, where I lead engineering for search and ads on noon Food.</p>
-    <p>I graduated Magna Cum Laude from New York University Abu&nbsp;Dhabi, with degrees in Computer Science and Mathematics.</p>
+    <div>
+      <h1>Shehryar Hanif</h1>
+      <p>I'm a Senior Software Engineer at noon in Dubai, where I lead engineering for search and ads on noon Food.</p>
+      <p>I graduated Magna Cum Laude from New York University Abu&nbsp;Dhabi, with degrees in Computer Science and Mathematics.</p>
+    </div>
+    <nav class="directory" aria-label="Sections">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+      <ul>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#awards">Awards</a></li>
+      </ul>
+      <ul>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+    </nav>
   </div>
   <img class="lines" src="images/lines.svg" alt="">
 </header>
 
 <main class="wrap">
-  <section>
+  <section id="work">
     <h2>Work</h2>
     <ul class="list">
       <li class="lead">
@@ -95,7 +111,7 @@
     </ul>
   </section>
 
-  <section>
+  <section id="research">
     <h2>Research</h2>
     <ul class="list">
       <li>
@@ -138,7 +154,7 @@
     </ul>
   </section>
 
-  <section>
+  <section id="projects">
     <h2>Projects</h2>
     <ul class="list">
       <li>
@@ -199,7 +215,8 @@
     </ul>
   </section>
 
-  <section>
+  <div class="band">
+  <section id="education">
     <h2>Education</h2>
     <ul class="list">
       <li>
@@ -223,7 +240,7 @@
     </ul>
   </section>
 
-  <section>
+  <section id="awards">
     <h2>Awards</h2>
     <ul class="list">
       <li>
@@ -249,7 +266,9 @@
     </ul>
   </section>
 
-  <section>
+  </div>
+
+  <section id="skills">
     <h2>Skills</h2>
     <ul class="list">
       <li>
