@@ -155,6 +155,21 @@ header {
   text-decoration: none;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .top li:first-child a {
+    background: linear-gradient(100deg, currentColor 38%, #35c3cf 50%, currentColor 62%) 100% / 300%;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gleam 2.4s ease-in-out .8s 2;
+  }
+}
+
+@keyframes gleam {
+  to {
+    background-position: 0;
+  }
+}
+
 .hero {
   padding-block: clamp(28px, 4.5vw, 64px) 0;
 }
